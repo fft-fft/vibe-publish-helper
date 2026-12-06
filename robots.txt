@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fft-fft.github.io/vibe-publish-helper/sitemap.xml
